@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+ul{
+    display: flex;
+    gap: 20px;
+    
+
+}
+li{
+    list-style: none;
+    font-size: larger;
+    font-style: initial;
+    padding: 30px 10px;
+
+}
+p{
+    padding: 20PX 10PX;
+    color: azure;
+    font-size: 40px;
+    font-family: initial;
+}
+p:hover{
+    color: rgb(160, 91, 6);
+}
+a{
+    text-decoration: none;
+    color: rgb(253, 251, 251);
+    
+}
+a:hover{
+    color: rgb(239, 146, 7);
+}
+body{
+    background-image: url(Capture\ d\'écran\ 2025-07-14\ 211129.png);
+    
+    
+
+}
+h1{
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+
+
+}
+h4{
+    color: aliceblue;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+.button2{
+   border-radius: 12px red;
+   gap: 30px;
+   
+
+   
+}
+.button1{
+    padding: 8px;
+    border-radius: 20px ;
+    border: solid 0px;
+    width: 100px;
+    background-color: blueviolet;
+
+    
+}
+.button1:hover{
+    
+    background-color: rgb(70, 27, 111);
+    
+}
+.button{
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+    gap: 50px;
+}
+.total{
+    height: 300px;
+    width: 700px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    
+    
+}
+
+
+main{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    
+    height: 500px;
+    
+}
+
+
+   
+    
